@@ -1,0 +1,28 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+venv/
+env/
+.venv/
+
+# --- IDE Settings (VS Code, PyCharm, etc) ---
+.vscode/
+.idea/
+*.swp
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+
+# --- Media Files (Do not upload these to GitHub!) ---
+# GitHub has a file size limit. You don't want to accidentally 
+# push the movie you are testing with.
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.flv
